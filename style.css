@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #8db6f5;
+    font-family: Arial, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+main{
+    margin:20px auto;
+    background-color: white;
+    width: 400px;
+    height: 100vh;
+    padding: 20px;
+}
+.notification-tap{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding:0px 20px
+}
+.notification-tap p{
+    margin: 5px 0px;
+    font-size: 12px;
+}
+.notification-tap span{
+color: #4b77d1;
+font-weight: bold;
+}
+.notification_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    /* padding:0px 20px; */
+}
+.notification_header p{
+    font-weight: bold
+}
+.notification_tab{
+    display: flex;
+    align-items: center;
+    /* gap: 10px; */
+    padding: 10px;
+    border-bottom: 1px solid #d3d3d3;
+}
+.card{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* padding: 10px 20px; */
+    /* border-bottom: 1px solid #d3d3d3; */
+}
+.profile{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 20px auto;
+}
