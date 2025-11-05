@@ -1,95 +1,145 @@
+<!-- @format -->
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Notification Screen</title>
-</head>
-<body>
-   
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<title>Notification Screen</title>
+	</head>
+	<body>
+		<main>
+			<div class="header">
+				<div class="notification-nav">
+					<div>
+						<h2>Notifications</h2>
+						<p>You have <span>3 new notifications</span> today</p>
+					</div>
 
-   <main>
-        <div class="notification-tap">
-            <div>
-            <h1>Notifications</h1>
-            <p>You have <span>3 new notifications</span> today </p>
-            </div>
-        
-            <img src="images/tune_24dp_4B77D1_FILL0_wght400_GRAD0_opsz24.svg" alt="filter icon">
-        </div>
-        <div class="notification_header">
-            <img src="images/notifications_24dp_4B77D1_FILL0_wght400_GRAD0_opsz24.svg" alt="Notification bell">
-            <p>Notifications</p>
-            <img src="images/mark_email_unread_24dp_4B77D1_FILL0_wght400_GRAD0_opsz24.svg" alt="UNREAD icon">
-        </div>
+					<a href="/">
+						<img
+							src="images/tune_24dp_4B77D1_FILL0_wght400_GRAD0_opsz24.svg"
+							class="filter_icon"
+							alt="filter icon"
+						/>
+					</a>
+				</div>
+				<div class="notification_header">
+					<a href="/">
+						<img
+							src="images/notifications_24dp_4B77D1_FILL0_wght400_GRAD0_opsz24.svg"
+							alt="Notification bell"
+						/>
+					</a>
+					<p>Notifications</p>
+					<a href="/">
+						<img
+							src="images/mark_email_unread_24dp_4B77D1_FILL0_wght400_GRAD0_opsz24.svg"
+							alt="UNREAD icon"
+						/>
+					</a>
+				</div>
+			</div>
 
-        <div class="notifications_container">
-            <div class="unread_notification">
+			<div class="notifications_container">
+				<div class="unread_notification">
+					<a href="/">
+						<div class="notification_tab_card">
+							<div class="card">
+								<img
+									src="images/christina-wocintechchat-com-SJvDxw0azqw-unsplash.jpg"
+									class="profile"
+									alt="Important notification"
+								/>
+								<div>
+									<h4>Kate Young</h4>
+									<p class="action">commented on your photo</p>
+									<p class="comment">
+										Great shot adam! Really enjoying the composition
+										on this piece
+									</p>
+								</div>
+							</div>
+							<p class="timestamp">5 mins ago</p>
+						</div>
+						<div class="notification_tab_card">
+							<div class="card">
+								<img
+									src="images/danny-postma-zNxOw2JFNKs-unsplash.jpg"
+									class="profile"
+									alt="Important notification"
+								/>
+								<div>
+									<h4>Brandon Newman</h4>
+									<p class="action">Liked your album: UI/UX inspo</p>
+									<!-- <p>Great shot adam! Really enjoying the composition on this piece</p> -->
+								</div>
+							</div>
+							<p class="timestamp">21 mins ago</p>
+						</div>
+					</a>
+				</div>
+				<div class="read_notifications">
+					<div class="notification_tab_read">
+						<div class="card">
+							<img
+								src="images/jurica-koletic-7YVZYZeITc8-unsplash.jpg"
+								class="profile"
+								alt="Important notification"
+							/>
+							<div>
+								<h4>Dave Wood</h4>
+								<p class="action">
+									Liked your photo: Daily UI challenge 049
+								</p>
+								<!-- <p>Great shot adam! Really enjoying the composition on this piece</p> -->
+							</div>
+						</div>
+						<p class="timestamp">2 hrs ago</p>
+					</div>
 
-                <div class="notification_tab">
-                    <div class="card">
-                        <img src="images/christina-wocintechchat-com-SJvDxw0azqw-unsplash.jpg" class="profile" alt="Important notification">
-                        <div>
-                            <h4>Kate Young</h4>
-                            <p>commented on your photo</p>
-                            <p>Great shot adam! Really enjoying the composition on this piece</p>
-                        </div>
-                    </div>
-                    <p class="timestamp">5 mins ago</p>
-                </div>
-    
-                 <div class="notification_tab">
-                    <div  class="card">
-                        <img src="images/danny-postma-zNxOw2JFNKs-unsplash.jpg" class="profile" alt="Important notification">
-                        <div>
-                            <h4>Brandon Newman</h4>
-                            <p>Liked your album: UI/UX inspo</p>
-                            <!-- <p>Great shot adam! Really enjoying the composition on this piece</p> -->
-                        </div>
-                    </div>
-                    <p class="timestamp">21 mins ago</p>
-                </div>
-            </div>
-          
-            <div class="notification_tab">
-                <div class="card">
-                    <img src="images/jurica-koletic-7YVZYZeITc8-unsplash.jpg" class="profile" alt="Important notification">
-                    <div>
-                        <h4>Dave Wood</h4>
-                        <p>Liked your photo: Daily UI challenge 049</p>
-                        <!-- <p>Great shot adam! Really enjoying the composition on this piece</p> -->
-                    </div>
-                </div>
-                <p class="timestamp">2 hrs ago</p>
-            </div>
+					<div class="notification_tab_read">
+						<div class="card">
+							<img
+								src="images/prince-akachi-J1OScm_uHUQ-unsplash.jpg"
+								class="profile"
+								alt="Important notification"
+							/>
+							<div>
+								<h4>Kate Young</h4>
+								<p class="action">
+									Liked your photo: Daily UI challenge 049
+								</p>
+								<!-- <p>Great shot adam! Really enjoying the composition on this piece</p> -->
+							</div>
+						</div>
+						<p class="timestamp">3 hrs ago</p>
+					</div>
 
-            <div class="notification_tab">
-                <div class="card">
-                    <img src="images/prince-akachi-J1OScm_uHUQ-unsplash.jpg" class="profile" alt="Important notification">
-                    <div>
-                        <h4>Kate Young</h4>
-                        <p>Liked your photo: Daily UI challenge 049</p>
-                        <!-- <p>Great shot adam! Really enjoying the composition on this piece</p> -->
-                    </div>
-                </div>
-                <p class="timestamp">3 hrs ago</p>
-            </div>
+					<div class="notification_tab_read">
+						<div class="card">
+							<img
+								src="images/troy-spoelma-3paKXHWzsDw-unsplash (1).jpg"
+								class="profile"
+								alt="Important notification"
+							/>
+							<div>
+								<h4>Anna Lee</h4>
+								<p class="action">Commented on your photo</p>
+								<p class="comment">
+									Woah! Loving these colour! Keep it up
+								</p>
+							</div>
+						</div>
+						<p class="timestamp">3 hrs ago</p>
+					</div>
+				</div>
+			</div>
 
-            <div class="notification_tab">
-                <div class="card">
-                    <img src="images/troy-spoelma-3paKXHWzsDw-unsplash (1).jpg" class="profile" alt="Important notification">
-                    <div>
-                        <h4>Anna Lee</h4>
-                        <p>Commented on your photo</p>
-                        <p>Woah! Loving these colour! Keep it up</p>
-                    </div>
-                </div>
-                <p class="timestamp">3 hrs ago</p>
-            </div>
-        </div>
-
-        <p>See all incoming activity</p>
-   </main>
-</body>
+			<a href="/">
+				<p class="later_notofication">See all incoming activity</p>
+			</a>
+		</main>
+	</body>
 </html>
